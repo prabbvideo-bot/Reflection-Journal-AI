@@ -2,5 +2,7 @@
   "name": "Reflection Journal",
   "description": "A production-ready personal reflection journal powered by Firebase Authentication, Cloud Firestore, and Gemini AI insights.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
